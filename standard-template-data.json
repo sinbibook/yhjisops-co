@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.8.0",
-    "generatedAt": "2026-12-29T06:42:50.755723508Z",
+    "version": "1.9.0",
+    "generatedAt": "2026-12-29T07:20:57.148853822Z",
     "templateType": "trip_d2",
     "propertyId": "80e04c83-0d25-4140-896b-7b4870d91ed4",
     "homepageId": "01a21583-4d6a-7bfe-8591-1254b017fda0"
@@ -22,7 +22,7 @@
     "checkin": "14:00",
     "checkout": "11:00",
     "checkInOutInfo": "[입퇴실안내]\n- 입실: 14시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 18시 00분\n※ 22시 이후 입실 사전 연락 필수\n※ 11시 퇴실 시간 반드시 준수해야 함",
-    "usageGuide": "[입퇴실안내]\n- 입실: 14시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 18시 00분\n※ 22시 이후 입실 사전 연락 필수\n※ 11시 퇴실 시간 반드시 준수해야 함\n\n[인원추가정보]\n[연령기준]\n- 성인: 8세 이상\n- 아동: 12개월 이상~8세 미만\n- 유아: 12개월 미만\n\n[추가 요금]\n- 전객실\n- 요금: 성인 1인 15,000원, 아동 1인 15,000원, 유아 무료\n(1박기준/현장결제)\n※ 기준 인원 외 인원 추가 시 추가 요금을 별도로 지불하셔야 합니다.\n\n[공용바베큐]\n- 이용 객실: 전 객실 \n- 이용 장소:1층 공용바베큐장\n- 바베큐 형태: 숯불\n- 제공 구성: 장소만 제공, 개인 바베큐 용품은 개별 지참 필요\n- 이용 요금: 무료\n- 신청 시간: 제한없음\n- 이용 시간: ~22:00\n※ 우천,동계, 강풍 시 옥상 이용 불가하나 1층은 이용 가능(천막 있음) \n※ 준비 소요시간 제한 없음 \n※ 숯불은 1층 야외 공동 바베큐장만 가능 (옥상은 숯불 이용 불가)\n※ 옥상은 콘센트 구비되어 있어 버너/인덕션/전기그릴 지참 시 이용 가능\n\n[편의 및 주변 시설]\n- 와이파이 보유\n- 엘레베이터 미보유\n- 넷플릭스 이용 불가\n- OTT 이용 불가\n- 마트: 차량으로 약 15분 거리에 위치 \n- 편의점: 도보로 약 3분 거리에 위치\n\n[교통편]\n삼척 지수 펜션 홈페이지 '오시는길'에서 확인 가능합니다.",
+    "usageGuide": "[입퇴실안내]\n- 입실: 14시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 18시 00분\n※ 22시 이후 입실 사전 연락 필수\n※ 11시 퇴실 시간 반드시 준수해야 함\n\n[인원추가정보]\n[연령기준]\n- 성인: 8세 이상\n- 아동: 12개월 이상~8세 미만\n- 유아: 12개월 미만\n\n[추가요금]\n- 결제방법: 후결제(현장결제)\n※ 기준 인원 외 인원 추가 시 추가 요금을 별도로 지불하셔야 합니다.\n\n[공용바베큐]\n- 이용 객실: 전 객실 \n- 이용 장소:1층 공용바베큐장\n- 바베큐 형태: 숯불\n- 제공 구성: 장소만 제공, 개인 바베큐 용품은 개별 지참 필요\n- 이용 요금: 무료\n- 신청 시간: 제한없음\n- 이용 시간: ~22:00\n※ 우천,동계, 강풍 시 옥상 이용 불가하나 1층은 이용 가능(천막 있음) \n※ 준비 소요시간 제한 없음 \n※ 숯불은 1층 야외 공동 바베큐장만 가능 (옥상은 숯불 이용 불가)\n※ 옥상은 콘센트 구비되어 있어 버너/인덕션/전기그릴 지참 시 이용 가능\n\n[편의 및 주변 시설]\n- 와이파이 보유\n- 엘레베이터 미보유\n- 넷플릭스 이용 불가\n- OTT 이용 불가\n- 마트: 차량으로 약 15분 거리에 위치 \n- 편의점: 도보로 약 3분 거리에 위치\n\n[교통편]\n삼척 지수 펜션 홈페이지 '오시는길'에서 확인 가능합니다.",
     "reservationGuide": "",
     "province": "도/시",
     "city": "시/군/구",
@@ -244,7 +244,7 @@
           {
             "id": "01a2c067-f17e-7756-b2a3-99c1bdd559a9",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/29/WF1kahA4KDSO.jpg",
-            "sortOrder": 0,
+            "sortOrder": 1,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -254,7 +254,7 @@
           {
             "id": "01a2c067-fd8b-7002-83b9-d0e7ab212b56",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/29/ENHqpLRly0mh.jpg",
-            "sortOrder": 0,
+            "sortOrder": 2,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -262,7 +262,7 @@
           {
             "id": "01a2c068-1116-7eaf-86d0-44b467b60fda",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/29/8Te7uA5pn3yL.jpg",
-            "sortOrder": 1,
+            "sortOrder": 3,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -270,7 +270,7 @@
           {
             "id": "01a2c068-23c5-7d3b-b80b-53eb33b8dd32",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/29/J6pyo34m1Seg.jpg",
-            "sortOrder": 2,
+            "sortOrder": 4,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -278,7 +278,7 @@
           {
             "id": "01a2c068-3584-7bd7-b9ca-e7308c61f987",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/29/ucEXHlSPbTmo.jpg",
-            "sortOrder": 3,
+            "sortOrder": 5,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -286,15 +286,15 @@
           {
             "id": "01a2c068-48a8-77eb-b256-189ce28f2e42",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/29/LyUEiYC28M3W.jpg",
-            "sortOrder": 4,
+            "sortOrder": 6,
             "description": "",
             "isSelected": true,
             "blockId": null
           },
           {
-            "id": "01a2c068-5677-74f7-8bd0-afd3a1065cbd",
-            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/29/JymMwUKhvTbN.jpg",
-            "sortOrder": 5,
+            "id": "01a2c0ab-b6bd-77b2-bd77-82662cfe9d54",
+            "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/29/mNn7jPa6Ydrh.jpg",
+            "sortOrder": 7,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -302,7 +302,7 @@
           {
             "id": "01a2c068-6386-740d-ad12-73100d9d8198",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/29/P8adeZHDIisG.jpg",
-            "sortOrder": 6,
+            "sortOrder": 8,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -310,7 +310,7 @@
           {
             "id": "01a2c068-76b6-7017-a1a6-62cb1df85ca9",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/29/TkRWu4KBZgbM.jpg",
-            "sortOrder": 7,
+            "sortOrder": 9,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -1106,72 +1106,72 @@
                 "title": "",
                 "images": [
                   {
-                    "id": "01a2c069-7551-7a06-9b9a-2ff426765672",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a21583-4d6a-7bfe-8591-1254b017fda0/index_hero/1798524466020-ttnmeto3mc.jpg",
+                    "id": "01a2c0ac-657f-7a14-ad24-53c43d10aeaa",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a21583-4d6a-7bfe-8591-1254b017fda0/index_hero/1798528852067-gxy5oagb8t.jpg",
                     "sortOrder": 0,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
                   },
                   {
-                    "id": "01a2c069-74e7-7ed5-9639-a67f333a7c70",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a21583-4d6a-7bfe-8591-1254b017fda0/index_hero/1798524466017-oyh89rj7se.jpg",
+                    "id": "01a2c0ac-6237-7b44-8808-753391efc0b7",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a21583-4d6a-7bfe-8591-1254b017fda0/index_hero/1798528852118-u7t7bmjlmn.jpg",
                     "sortOrder": 1,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
                   },
                   {
-                    "id": "01a2c069-7557-7049-b71d-8becd233a225",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a21583-4d6a-7bfe-8591-1254b017fda0/index_hero/1798524466018-avfci6k2tp.jpg",
+                    "id": "01a2c0ac-63c8-7c29-bfd5-ec02f29d2192",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a21583-4d6a-7bfe-8591-1254b017fda0/index_hero/1798528852051-y45eku247o.jpg",
                     "sortOrder": 2,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
                   },
                   {
-                    "id": "01a2c069-7552-7869-ab02-e8f7e6f0bc5b",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a21583-4d6a-7bfe-8591-1254b017fda0/index_hero/1798524466018-9450s3b645.jpg",
+                    "id": "01a2c0ac-6394-7634-81b2-a6c4ff3ae4da",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a21583-4d6a-7bfe-8591-1254b017fda0/index_hero/1798528852058-m4oawg0w7p.jpg",
                     "sortOrder": 3,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
                   },
                   {
-                    "id": "01a2c069-75ab-75d4-b6c1-0752fefeef7d",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a21583-4d6a-7bfe-8591-1254b017fda0/index_hero/1798524466021-hdblme0430.jpg",
+                    "id": "01a2c0ac-61fc-71aa-9a37-38d538be8809",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a21583-4d6a-7bfe-8591-1254b017fda0/index_hero/1798528852082-befcwojby7.jpg",
                     "sortOrder": 4,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
                   },
                   {
-                    "id": "01a2c069-74f9-744b-aa2f-0c9bcd91d216",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a21583-4d6a-7bfe-8591-1254b017fda0/index_hero/1798524466020-bc5gppss01.jpg",
+                    "id": "01a2c0ac-6288-7393-b118-b6e188c74121",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a21583-4d6a-7bfe-8591-1254b017fda0/index_hero/1798528852084-7zxgr9ci9v.jpg",
                     "sortOrder": 5,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
                   },
                   {
-                    "id": "01a2c069-75aa-71fe-ad8d-95b2eceb600d",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a21583-4d6a-7bfe-8591-1254b017fda0/index_hero/1798524466117-cn30yoj4zy.jpg",
+                    "id": "01a2c0ac-623d-7f41-a80f-cf6f7e302fcd",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a21583-4d6a-7bfe-8591-1254b017fda0/index_hero/1798528852086-8e4pem3il0.jpg",
                     "sortOrder": 6,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
                   },
                   {
-                    "id": "01a2c069-7534-7dcd-8055-009af0f9b630",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a21583-4d6a-7bfe-8591-1254b017fda0/index_hero/1798524466020-16jvtf1uzd.jpg",
+                    "id": "01a2c0ac-6714-70f5-9094-385f6a2a49b4",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a21583-4d6a-7bfe-8591-1254b017fda0/index_hero/1798528852097-cfaol0nf5r.jpg",
                     "sortOrder": 7,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
                   },
                   {
-                    "id": "01a2c069-75f9-7d2b-872e-b741079f51dd",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a21583-4d6a-7bfe-8591-1254b017fda0/index_hero/1798524466017-qczeonn7tf.jpg",
+                    "id": "01a2c0ac-62ab-7a6f-b52c-868453e54ebc",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a21583-4d6a-7bfe-8591-1254b017fda0/index_hero/1798528852078-0k6bgc4ebk.jpg",
                     "sortOrder": 8,
                     "description": "",
                     "isSelected": true,
@@ -1564,7 +1564,7 @@
                     {
                       "id": "01a2c086-d826-76f2-b13f-d910a95bfc44",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a21583-4d6a-7bfe-8591-1254b017fda0/nearby_attractions_about/1798526391988-q6vb0nf0z6.jpg",
-                      "sortOrder": 5,
+                      "sortOrder": 0,
                       "description": "",
                       "isSelected": true,
                       "blockId": "b3a8acee-e3d8-4f7f-bb05-d5a9a2cd012c"
@@ -1579,7 +1579,7 @@
                     {
                       "id": "01a21583-7401-7fb7-b86c-28100de9b373",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a21583-4d6a-7bfe-8591-1254b017fda0/nearby_attractions_about/1795657259529-vtvapdpcms.webp",
-                      "sortOrder": 0,
+                      "sortOrder": 1,
                       "description": "→ 펜션에서 약 1.16km 자동차로 약 3분",
                       "isSelected": true,
                       "blockId": "e0b02808-2db3-4103-a61b-c8f7c0dbbaa7"
@@ -1594,7 +1594,7 @@
                     {
                       "id": "01a21583-7401-7af2-83fb-e52a5b70bb3e",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a21583-4d6a-7bfe-8591-1254b017fda0/nearby_attractions_about/1795657259854-zw7f97uso9.webp",
-                      "sortOrder": 1,
+                      "sortOrder": 2,
                       "description": "→ 펜션에서 약 667m 자동차로 약 1분",
                       "isSelected": true,
                       "blockId": "dec97df1-27fc-4917-b11e-291cdc39ea1c"
@@ -1609,7 +1609,7 @@
                     {
                       "id": "01a21583-740b-791e-b1aa-553bedfab75c",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a21583-4d6a-7bfe-8591-1254b017fda0/nearby_attractions_about/1795657259909-8vfjrth8uv.webp",
-                      "sortOrder": 2,
+                      "sortOrder": 3,
                       "description": "→ 펜션에서 약 4.32km 자동차로 약 7분",
                       "isSelected": true,
                       "blockId": "75e13298-64f2-474a-b615-127d318763a2"
@@ -1624,7 +1624,7 @@
                     {
                       "id": "01a21583-7413-770e-9174-295ec6b8d5af",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a21583-4d6a-7bfe-8591-1254b017fda0/nearby_attractions_about/1795657259951-foncwp9kjk.webp",
-                      "sortOrder": 3,
+                      "sortOrder": 4,
                       "description": "→ 펜션에서 약 44.18km 자동차로 약 55분",
                       "isSelected": true,
                       "blockId": "40f23e77-9500-4068-995a-e758cdd8abd8"
@@ -1639,7 +1639,7 @@
                     {
                       "id": "01a21583-741c-753e-9b1f-30fa6f04b824",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a21583-4d6a-7bfe-8591-1254b017fda0/nearby_attractions_about/1795657259902-lkclguea0r.webp",
-                      "sortOrder": 4,
+                      "sortOrder": 5,
                       "description": "→ 펜션에서 약 44.18km 자동차로 약 55분",
                       "isSelected": true,
                       "blockId": "d167f85b-112b-45c4-bf77-f0f0f3f6986e"
