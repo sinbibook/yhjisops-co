@@ -119,50 +119,25 @@
   };
 
   // MAPPER: facilities[current].images → [data-facility-bnr] (교차 레이아웃)
-  // 원본 레이아웃이 li 2개 고정(좌 img+txt / 우 txt+img)이라 앞 2장만 사용한다.
+  // 원본 레이아웃이 li 2개 고정(좌 img / 우 img)이라 앞 2장만 사용한다.
   // 나머지 이미지는 히어로 슬라이더([data-facility-hero-slides])에서 전부 노출된다.
-  // li 내부 문구는 데이터 우선, 비어 있으면 폴백:
-  //   strong : facilities[current].nameEn → name → "Special Intro"
-  //   p      : image.description → "Stay with your beloved companion …"
+  // 사진 옆 글(시설명 + 영문 기본 문구)은 위 제목·설명과 겹쳐 보여서 그리지 않는다 (12-15 요청).
+  // 사진만 남기고, 짝수 줄은 오른쪽에 붙여 지그재그를 유지한다 (.no_txt, sub.css).
   FacilityMapper.prototype.mapBnr = function (fac) {
     var ul = document.querySelector('[data-facility-bnr]');
     if (!ul) return;
 
     var images = this.getSelectedImages((fac && fac.images) || []).slice(0, this.BNR_MAX);
-    var titleHtml = fac && fac.nameEn ? nl2br(fac.nameEn) : '';
-    if (!titleHtml && fac && fac.name) titleHtml = nl2br(fac.name);
-    if (!titleHtml) titleHtml = 'Special Intro';
-    var descFallback = this.BNR_FALLBACK_DESC_HTML;
-
-    if (!images.length) images = [{ url: '', description: '' }];
+    if (!images.length) images = [{ url: '' }];
 
     ul.innerHTML = '';
-    images.forEach(function (imgData, index) {
+    ul.classList.add('no_txt');
+    images.forEach(function (imgData) {
       var li = document.createElement('li');
-
       var imgDiv = document.createElement('div');
       imgDiv.className = 'img';
       setBackground(imgDiv, imgData.url, true);
-
-      var txtDiv = document.createElement('div');
-      txtDiv.className = 'txt';
-      var inner = document.createElement('div');
-      var strong = document.createElement('strong');
-      strong.innerHTML = titleHtml;
-      var p = document.createElement('p');
-      p.innerHTML = imgData.description ? nl2br(imgData.description) : descFallback;
-      inner.appendChild(strong);
-      inner.appendChild(p);
-      txtDiv.appendChild(inner);
-
-      // 교차: 짝수 index(odd nth) → img 먼저, 홀수 index(even nth) → txt 먼저
-      if (index % 2 === 0) {
-        li.appendChild(imgDiv);
-        li.appendChild(txtDiv);
-      } else {
-        li.appendChild(txtDiv);
-        li.appendChild(imgDiv);
-      }
+      li.appendChild(imgDiv);
       ul.appendChild(li);
     });
   };

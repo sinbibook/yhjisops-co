@@ -34,7 +34,7 @@
     this.mapPropertyName();
     this.mapPropertyNameEn();
     this.mapHeroText();
-    this.mapHeroImages();
+    this.mapPieceImages();
     this.mapAboutBanner();
     this.mapClosingBanner();
 
@@ -54,9 +54,11 @@
     return (pages.index && pages.index.sections && pages.index.sections[0]) || {};
   };
 
-  // hero.images 하나에 두 영역이 들어온다 (크롤러 규약).
-  //   마커 없음            → 히어로 슬라이더 (원본 view.html)
-  //   description:'about_img' → 글 아래 3칸 줄 (원본 about.html)
+  // 소개 글 아래 3칸 줄(조각컷)의 사진은 히어로와 섞이지 않게 따로 둔다.
+  //   1순위: 글 없이 사진만 2장 이상인 소개 블록(about[]) — 백오피스에서 조각컷 전용 블록으로 쓴다
+  //   2순위: hero.images 중 description:'about_img' — 예전 크롤러가 히어로에 함께 담던 방식
+  // 둘 다 없으면 줄을 숨긴다. 히어로(메인소개 섹션) 사진을 끌어다 채우지 않는다.
+  // 글 있는 블록과 글 없이 사진 1장뿐인 블록은 교차 배너다 (기존 사이트에 이런 블록이 있다).
   // 배열 위치로 나누지 않는 이유: 어드민이 이미지 배열을 화면 상태로 재조립하면서
   // 순서를 바꾼다. description 은 보존된다.
   var ABOUT_IMG_MARK = 'about_img';
@@ -65,14 +67,33 @@
     return !!img && img.description === ABOUT_IMG_MARK;
   }
 
-  MainMapper.prototype.pickAboutImg = function (images) {
-    return (images || []).filter(isAboutImg);
-  };
+  function hasText(value) {
+    return !!(value && String(value).trim());
+  }
 
   MainMapper.prototype.excludeAboutImg = function (images) {
     return (images || []).filter(function (img) {
       return !isAboutImg(img);
     });
+  };
+
+  MainMapper.prototype.isPieceBlock = function (block) {
+    if (!block || hasText(block.title) || hasText(block.description)) return false;
+    var images = this.getSelectedImages(block.images || []);
+    return images.length >= 2 || images.some(isAboutImg);
+  };
+
+  MainMapper.prototype.getPieceImages = function () {
+    var section = this.getMainSection();
+    var self = this;
+    var fromBlocks = (section.about || []).reduce(function (list, block) {
+      return self.isPieceBlock(block)
+        ? list.concat(self.getSelectedImages(block.images || []))
+        : list;
+    }, []);
+    if (fromBlocks.length) return fromBlocks;
+
+    return this.getSelectedImages((section.hero || {}).images || []).filter(isAboutImg);
   };
 
   // MAPPER: pages.main.sections[0].hero.images[isSelected] → 히어로 슬라이더
@@ -134,30 +155,16 @@
     if (descEl) descEl.innerHTML = hero.description ? nl2br(hero.description) : '';
   };
 
-  // MAPPER: 소개 섹션(hero).images[isSelected] → [data-main-hero-images] (li>img 동적 생성)
-  //
-  // 원본 2페이지(about=펜션소개 글, view=외경 히어로)를 main 하나로 합친 자리다.
-  // 글은 about.html, 이 이미지들은 view.html 히어로 슬라이더(원본 9장)에서 온다.
-  // 원본이 3장이 아니므로 개수를 자르지 않는다.
-  MainMapper.prototype.mapHeroImages = function () {
-    var hero = this.getMainSection().hero || {};
-    var ul = document.querySelector('[data-main-hero-images]');
+  // MAPPER: 조각컷(getPieceImages) → [data-main-piece-images] (li>img 동적 생성)
+  // 개수를 자르지 않는다 (3칸씩 줄바꿈). 없으면 회색 판까지 통째로 숨긴다.
+  MainMapper.prototype.mapPieceImages = function () {
+    var ul = document.querySelector('[data-main-piece-images]');
     if (!ul) return;
 
-    // 마커가 붙은 것만 쓴다. 없으면(마커 이전 데이터) 종전처럼 앞에서부터 채운다
-    var all = this.getSelectedImages(hero.images || []);
-    var marked = this.pickAboutImg(all);
-    var images = marked.length ? marked : all;
+    var images = this.getPieceImages();
+    var box = ul.closest('.about_img');
+    if (box) box.classList.toggle('is_empty', !images.length);
     ul.innerHTML = '';
-
-    if (!images.length) {
-      var liPh = document.createElement('li');
-      var imgPh = document.createElement('img');
-      ImageHelpers.applyPlaceholder(imgPh);
-      liPh.appendChild(imgPh);
-      ul.appendChild(liPh);
-      return;
-    }
 
     images.forEach(function (imgData) {
       var li = document.createElement('li');
@@ -174,14 +181,16 @@
   };
 
   // MAPPER: main.about[0..] → [data-main-about-bnr] 교차 배너 (블록당 li 1개, 좌 img+txt / 우 txt+img)
-  // 위쪽 title/description/about_img 는 hero 를 쓰므로 about 은 블록 영역 전용이다 (about[0]부터 순회).
+  // 조각컷 블록(isPieceBlock)은 위쪽 3칸 줄이 쓰므로 뺀다.
   // li 내부: strong = about[i].title, p = about[i].description
   MainMapper.prototype.mapAboutBanner = function () {
     var ul = document.querySelector('[data-main-about-bnr]');
     if (!ul) return;
 
-    var blocks = this.getMainSection().about || [];
     var self = this;
+    var blocks = (this.getMainSection().about || []).filter(function (block) {
+      return !self.isPieceBlock(block);
+    });
 
     // 소개 블록이 없으면 매핑 위치를 알 수 있도록 라벨 li 1개를 남긴다
     if (!blocks.length) {
