@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.6.0",
-    "generatedAt": "2026-12-29T06:35:42.161007134Z",
+    "version": "1.7.0",
+    "generatedAt": "2026-12-29T06:39:54.781656591Z",
     "templateType": "trip_d2",
     "propertyId": "80e04c83-0d25-4140-896b-7b4870d91ed4",
     "homepageId": "01a21583-4d6a-7bfe-8591-1254b017fda0"
@@ -1547,8 +1547,8 @@
                 "title": "",
                 "images": [
                   {
-                    "id": "01a21583-73f0-7bad-b97d-7f1a08346d70",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a21583-4d6a-7bfe-8591-1254b017fda0/nearby_attractions_hero/1795657259512-n1kf3e0q55.webp",
+                    "id": "01a2c086-d814-7961-9c16-7704221de8f7",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a21583-4d6a-7bfe-8591-1254b017fda0/nearby_attractions_hero/1798526391990-2kl1rhu3wz.jpg",
                     "sortOrder": 0,
                     "description": "",
                     "isSelected": true,
@@ -1562,10 +1562,10 @@
                   "title": "장호해수욕장",
                   "images": [
                     {
-                      "id": "01a21583-73fd-755b-be90-8e356a1724bf",
-                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a21583-4d6a-7bfe-8591-1254b017fda0/nearby_attractions_about/1795657259511-53cf7pmcdj.webp",
-                      "sortOrder": 0,
-                      "description": "→ 펜션에서 바로 앞",
+                      "id": "01a2c086-d826-76f2-b13f-d910a95bfc44",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a21583-4d6a-7bfe-8591-1254b017fda0/nearby_attractions_about/1798526391988-q6vb0nf0z6.jpg",
+                      "sortOrder": 5,
+                      "description": "",
                       "isSelected": true,
                       "blockId": "b3a8acee-e3d8-4f7f-bb05-d5a9a2cd012c"
                     }
@@ -1579,7 +1579,7 @@
                     {
                       "id": "01a21583-7401-7fb7-b86c-28100de9b373",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a21583-4d6a-7bfe-8591-1254b017fda0/nearby_attractions_about/1795657259529-vtvapdpcms.webp",
-                      "sortOrder": 1,
+                      "sortOrder": 0,
                       "description": "→ 펜션에서 약 1.16km 자동차로 약 3분",
                       "isSelected": true,
                       "blockId": "e0b02808-2db3-4103-a61b-c8f7c0dbbaa7"
@@ -1594,7 +1594,7 @@
                     {
                       "id": "01a21583-7401-7af2-83fb-e52a5b70bb3e",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a21583-4d6a-7bfe-8591-1254b017fda0/nearby_attractions_about/1795657259854-zw7f97uso9.webp",
-                      "sortOrder": 2,
+                      "sortOrder": 1,
                       "description": "→ 펜션에서 약 667m 자동차로 약 1분",
                       "isSelected": true,
                       "blockId": "dec97df1-27fc-4917-b11e-291cdc39ea1c"
@@ -1609,7 +1609,7 @@
                     {
                       "id": "01a21583-740b-791e-b1aa-553bedfab75c",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a21583-4d6a-7bfe-8591-1254b017fda0/nearby_attractions_about/1795657259909-8vfjrth8uv.webp",
-                      "sortOrder": 3,
+                      "sortOrder": 2,
                       "description": "→ 펜션에서 약 4.32km 자동차로 약 7분",
                       "isSelected": true,
                       "blockId": "75e13298-64f2-474a-b615-127d318763a2"
@@ -1624,7 +1624,7 @@
                     {
                       "id": "01a21583-7413-770e-9174-295ec6b8d5af",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a21583-4d6a-7bfe-8591-1254b017fda0/nearby_attractions_about/1795657259951-foncwp9kjk.webp",
-                      "sortOrder": 4,
+                      "sortOrder": 3,
                       "description": "→ 펜션에서 약 44.18km 자동차로 약 55분",
                       "isSelected": true,
                       "blockId": "40f23e77-9500-4068-995a-e758cdd8abd8"
@@ -1639,7 +1639,7 @@
                     {
                       "id": "01a21583-741c-753e-9b1f-30fa6f04b824",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a21583-4d6a-7bfe-8591-1254b017fda0/nearby_attractions_about/1795657259902-lkclguea0r.webp",
-                      "sortOrder": 5,
+                      "sortOrder": 4,
                       "description": "→ 펜션에서 약 44.18km 자동차로 약 55분",
                       "isSelected": true,
                       "blockId": "d167f85b-112b-45c4-bf77-f0f0f3f6986e"
