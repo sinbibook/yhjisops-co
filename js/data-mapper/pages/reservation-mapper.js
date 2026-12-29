@@ -113,7 +113,8 @@
   ReservationMapper.prototype.mapUsageGuide = function () {
     var el = document.querySelector('[data-reservation-usage-guide]');
     if (!el) return;
-    var guide = this.getProperty().usageGuide || '';
+    // ⚠️ usageGuide 뒤에 붙는 채널 문구 블록은 걷어낸다 (base-mapper stripChannelBlocks)
+    var guide = this.stripChannelBlocks(this.getProperty().usageGuide) || '';
     el.innerHTML = guide ? nl2br(guide) : '';
   };
 

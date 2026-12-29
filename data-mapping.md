@@ -249,9 +249,9 @@ Math.round((sqm / 3.305785) * 10) / 10 + '평'; // 1평 = 3.305785㎡, 소수 1�
 | `data-index-facility-slides`          | `.main_special .swiper-wrapper`        | `property.facilities[]`                                                                   |
 | `data-index-facility-tags`            | `.main_special .title_box p`           | `property.facilities[].name` (각 시설명에 `#` 붙여 공백 구분 나열, 예: `#찜질방 #노래방`) |
 | `data-property-name`                  | `p.menu_txt span`                      | `property.name`                                                                           |
-| `data-index-menu-image="reservation"` | `.menu_li` 첫 번째 `<img>`             | `index.essence.images` 중 `description === "menu_reservation"`                            |
-| `data-index-menu-image="main"`        | `.menu_li` 두 번째 `<img>`             | `index.essence.images` 중 `description === "menu_main"`                                   |
-| `data-index-menu-image="directions"`  | `.menu_li` 세 번째 `<img>`             | `index.essence.images` 중 `description === "menu_directions"`                             |
+| `data-index-menu-image="reservation"` | `.menu_li` 첫 번째 `<img>`             | `index.essence.images` 중 `description === "menu_reservation"` → 없으면 마커 없는 사진을 순서대로                            |
+| `data-index-menu-image="main"`        | `.menu_li` 두 번째 `<img>`             | `index.essence.images` 중 `description === "menu_main"` → 없으면 마커 없는 사진을 순서대로                                   |
+| `data-index-menu-image="directions"`  | `.menu_li` 세 번째 `<img>`             | `index.essence.images` 중 `description === "menu_directions"` → 없으면 마커 없는 사진을 순서대로                             |
 
 > ⚠️ `p.menu_txt` — 텍스트 내 숙소명은 `<span data-property-name>` 으로 감싸서 `property.name` 매핑. 나머지는 정적 텍스트.
 
@@ -262,6 +262,7 @@ Math.round((sqm / 3.305785) * 10) / 10 + '평'; // 1평 = 3.305785㎡, 소수 1�
 원본에서 이 3칸은 **각 페이지 히어로와 무관하게 손으로 고른 컷**이다
 (오시는길만 우연히 히어로와 겹치는 경우가 있다). 그래서 히어로에서 파생하지 않고,
 크롤러가 원본 `.menu_li` 이미지를 `pages.index.sections[0].essence.images` 에 담는다.
+백오피스 핵심 메시지 섹션에 직접 올린 사진은 마커가 없으므로, 마커로 채우고 남은 칸에 앞에서부터 순서대로 넣는다. 그래도 빈 칸만 아래 폴백을 쓴다.
 
 어느 칸인지는 **배열 위치가 아니라 `description` 마커**로 구분한다 —
 어드민 왕복에서 배열 순서는 보존되지 않기 때문이다.
@@ -330,7 +331,7 @@ roomtypes[i] 기준으로 슬라이드 동적 생성:
 | `data-property-name-en`         | `span.logo_txt`          | `property.nameEn`                                                                                                            |
 | `data-main-hero-title`          | `.inner h3`              | `pages.main.sections[0].hero.title` (**소개 섹션**)                                                                          |
 | `data-main-hero-description`    | `p.about_txt`            | `pages.main.sections[0].hero.description` (`\n`→`<br>`)                                                                      |
-| `data-main-hero-images`         | `.about_img ul.inner`    | `pages.main.sections[0].hero.images[isSelected]` (동적 생성, li>img 반복, **개수 제한 없음** — 원본 `view.html` 히어로 전부) |
+| `data-main-piece-images`        | `.about_img ul.inner`    | 조각컷 = `pages.main.sections[0].about[]` 중 **글 없이 사진만 2장 이상인 블록**의 `images[isSelected]` (동적 생성, 3칸씩 줄바꿈). 없으면 `hero.images` 중 `description === "about_img"`(예전 임포트분), 그것도 없으면 줄을 숨긴다 |
 | `data-main-about-bnr`           | `ul.about_bnr`           | `pages.main.sections[0].about[0..]` (**블록당 li 1개**, 동적 생성, 교차 레이아웃)                                            |
 | `data-main-closing-bg`          | `.about_wide_bnr`        | `pages.index.sections[0].closing.images[isSelected][0].url` (background-image)                                               |
 | `data-main-closing-title`       | `.about_wide_bnr strong` | `pages.index.sections[0].closing.title`                                                                                      |
@@ -340,7 +341,7 @@ roomtypes[i] 기준으로 슬라이드 동적 생성:
 
 ### data-main-about-bnr li 내부 구조
 
-위쪽 `title_box` / `about_txt` / `about_img` 는 **소개 섹션(`main.hero`)** 을 쓰므로, `main.about` 은 이 블록 영역 전용이다. **`about[0]`부터** 순회해 블록당 `<li>` 하나를 만든다.
+위쪽 `title_box` / `about_txt` 는 **소개 섹션(`main.hero`)** 을 쓴다. `main.about` 에서 조각컷 블록(글 없이 사진 2장 이상)은 `about_img` 줄이 쓰고, **나머지 블록**을 순회해 블록당 `<li>` 하나를 만든다 (아래 `i` 는 조각컷 블록을 뺀 순서).
 
 ```
 about[i] (i >= 0) 기준:
@@ -622,3 +623,21 @@ Room Preview(미리보기)  →  전체 객실 (그룹과 무관), 카드마다 
   매퍼는 이름만 바꾼다**.
 - 값이 없을 때(백오피스 미입력 → `""`) 는 건드리지 않으므로 기존 트립일레븐 문구가 그대로 남는다.
 - `trip11.kr` 링크는 변경하지 않는다.
+
+---
+
+## landing.html (선택 기능 — 여러 숙소 게이트)
+
+헤더/푸터가 없는 별도 페이지다. 한 운영자가 여러 숙소를 가진 경우 홈에 들어가기 전에 숙소 카드 1~3장을 보여 준다 (t-template-A 와 같은 구현).
+
+- `pages.landing.sections[0].enabled === true` 면 `index.html` 진입을 `landing.html` 로 되돌린다 (`index-mapper.js` 의 `shouldEnterLanding` · `earlyLandingGate`).
+- 어드민 미리보기(iframe), 같은 사이트 안에서 온 경우, 카드에 등록된 연결 숙소 도메인에서 온 경우는 건너뛴다. 쿼리 파라미터 없이 `document.referrer` 로만 가른다.
+- `enabled !== true` 인데 `landing.html` 을 직접 열면 `404.html` 로 보낸다.
+
+| data-\* 속성 / 요소     | JSON 경로 (`pages.landing.sections[0]` 기준)                                        |
+| ---------------------- | ----------------------------------------------------------------------------------- |
+| `data-landing-cards`   | `about[]` — `order` 순으로 li 동적 생성, `data-count` = `min(카드 수, 3)`             |
+| `.landing_card_bg`     | `about[i].images` 중 선택된 첫 장                                                   |
+| `.landing_card_logo_img` | `hero.images` 중 `blockId === about[i].blockId` (없으면 `about[i].propertyName` 글자) |
+| `.landing_card_title`  | `about[i].title` (입력했을 때만)                                                    |
+| 카드 링크(새 탭)       | `about[i].propertyId === property.id` → `./index.html`, 그 외 → `about[i].domain`, 도메인이 없으면 이동 없음 |
